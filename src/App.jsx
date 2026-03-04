@@ -368,15 +368,7 @@ function App() {
                             variant="contained"
                             color="primary"
                             size="small"
-                            disabled={
-                              !title ||
-                              !price ||
-                              !taxes ||
-                              !ads ||
-                              !discount ||
-                              !count ||
-                              !category
-                            }
+                           
                             onClick={() => {
                               setIsEdit(true);
                               setEditId(product.id);
